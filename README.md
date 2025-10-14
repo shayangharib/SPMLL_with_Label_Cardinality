@@ -54,12 +54,14 @@ If you find our work useful in your research, please consider citing our paper:
 
 ```latex
 @article{
-shayan2025singlepositive,
+gharib2025singlepositive,
 title={Single-positive Multi-label Learning with Label Cardinality},
-author={Shayan Gharib, Pierre-Alexandre Murena, Arto Klami},
+author={Shayan Gharib and Pierre-Alexandre Murena and Arto Klami},
 journal={Transactions on Machine Learning Research},
+issn={2835-8856},
 year={2025},
-url={https://openreview.net/forum?id=XEPPXH2nKu}
+url={https://openreview.net/forum?id=XEPPXH2nKu},
+note={Expert Certification}
 }
 ```
 ***
